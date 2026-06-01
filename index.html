@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sadia Mostofa | Portfolio</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gray-900 text-gray-100 font-sans scroll-smooth">
+
+    <!-- 1. NAVIGATION BAR -->
+    <nav class="fixed top-0 left-0 w-full bg-gray-900/90 backdrop-blur-md z-50 border-b border-gray-800">
+        <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+            <a href="#home" class="text-xl font-bold tracking-wider text-teal-400">SADIA.DEV</a>
+            <div class="hidden md:flex space-x-8 text-sm font-medium">
+                <a href="#home" class="hover:text-teal-400 transition">Home</a>
+                <a href="#skills" class="hover:text-teal-400 transition">Skills</a>
+                <a href="#projects" class="hover:text-teal-400 transition">Projects</a>
+                <a href="#contact" class="hover:text-teal-400 transition">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 2. HOMEPAGE / HERO SECTION (Required) -->
+    <section id="home" class="min-h-screen flex items-center justify-center pt-16 px-4">
+        <div class="max-w-4xl text-center">
+            <h2 class="text-teal-400 font-mono text-lg mb-3">Hi, my name is</h2>
+            <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight mb-4 text-white">
+                Sadia Mostofa.
+            </h1>
+            <h3 class="text-2xl md:text-4xl font-semibold text-gray-400 mb-6">
+                Computer Science & Engineering Student
+            </h3>
+            <p class="text-gray-400 max-w-xl mx-auto mb-8 text-base md:text-lg leading-relaxed">
+                I am an aspiring researcher and engineer specializing in building intelligent systems, data visualization, and analyzing human-centric technologies. Passionate about problem-solving and competitive programming.
+            </p>
+            <div>
+                <a href="#projects" class="inline-block px-6 py-3 border border-teal-400 text-teal-400 font-medium rounded hover:bg-teal-400/10 transition duration-300">
+                    View My Work
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. TECHNICAL SKILLS SECTION (Required) -->
+    <section id="skills" class="py-24 bg-gray-900 px-4">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl font-bold text-white mb-8 flex items-center gap-3">
+                <span class="text-teal-400 font-mono text-xl">01.</span> Technical Skills
+                <div class="h-[1px] bg-gray-700 flex-grow ml-4"></div>
+            </h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Category 1 -->
+                <div class="bg-gray-800/50 p-6 rounded-lg border border-gray-800">
+                    <h3 class="text-xl font-semibold text-white mb-4 flex items-center gap-2">
+                        <i class="fa-solid fa-code text-teal-400"></i> Languages & Frameworks
+                    </h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-gray-800 text-gray-300 px-3 py-1 rounded text-sm border border-gray-700">Python</span>
+                        <span class="bg-gray-800 text-gray-300 px-3 py-1 rounded text-sm border border-gray-700">C++</span>
+                        <span class="bg-gray-800 text-gray-300 px-3 py-1 rounded text-sm border border-gray-700">Streamlit</span>
+                        <span class="bg-gray-800 text-gray-300 px-3 py-1 rounded text-sm border border-gray-700">HTML5 / CSS3</span>
+                    </div>
+                </div>
+
+                <!-- Category 2 -->
+                <div class="bg-gray-800/50 p-6 rounded-lg border border-gray-800">
+                    <h3 class="text-xl font-semibold text-white mb-4 flex items-center gap-2">
+                        <i class="fa-solid fa-chart-pie text-teal-400"></i> Data Science & Tools
+                    </h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-gray-800 text-gray-300 px-3 py-1 rounded text-sm border border-gray-700">NumPy</span>
+                        <span class="bg-gray-800 text-gray-300 px-3 py-1 rounded text-sm border border-gray-700">Pandas</span>
+                        <span class="bg-gray-800 text-gray-300 px-3 py-1 rounded text-sm border border-gray-700">Matplotlib</span>
+                        <span class="bg-gray-800 text-gray-300 px-3 py-1 rounded text-sm border border-gray-700">Git & GitHub</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. PROJECTS SECTION (Required) -->
+    <section id="projects" class="py-24 bg-gray-800/30 px-4">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl font-bold text-white mb-8 flex items-center gap-3">
+                <span class="text-teal-400 font-mono text-xl">02.</span> Projects
+                <div class="h-[1px] bg-gray-700 flex-grow ml-4"></div>
+            </h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Project 1 -->
+                <div class="bg-gray-800 p-6 rounded-lg border border-gray-700 flex flex-col justify-between hover:-translate-y-1 transition duration-300">
+                    <div>
+                        <div class="flex justify-between items-center mb-4">
+                            <i class="fa-regular fa-folder text-3xl text-teal-400"></i>
+                            <a href="https://github.com/sadiamostofa9" target="_blank" class="text-gray-400 hover:text-teal-400 transition"><i class="fa-brands fa-github text-xl"></i></a>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-2">Remote Job Portal Website</h3>
+                        <p class="text-gray-400 text-sm mb-4">
+                            A prototype dashboard designed to match tech professionals with remote working opportunities, utilizing streamlined user data management architectures.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-2 text-xs font-mono text-gray-400">
+                        <span>Python</span>
+                        <span>Streamlit</span>
+                        <span>Data Arch</span>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="bg-gray-800 p-6 rounded-lg border border-gray-700 flex flex-col justify-between hover:-translate-y-1 transition duration-300">
+                    <div>
+                        <div class="flex justify-between items-center mb-4">
+                            <i class="fa-regular fa-folder text-3xl text-teal-400"></i>
+                            <a href="https://github.com/sadiamostofa9" target="_blank" class="text-gray-400 hover:text-teal-400 transition"><i class="fa-brands fa-github text-xl"></i></a>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-2">Scientific Data Analyzer</h3>
+                        <p class="text-gray-400 text-sm mb-4">
+                            An automated numerical processing framework built to clean, map, and visualize tabular experimental configurations.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-2 text-xs font-mono text-gray-400">
+                        <span>NumPy</span>
+                        <span>Pandas</span>
+                        <span>Matplotlib</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. CONTACT SECTION (Required) -->
+    <section id="contact" class="py-32 bg-gray-900 px-4 text-center">
+        <div class="max-w-md mx-auto">
+            <h2 class="text-teal-400 font-mono text-sm mb-2">03. What's Next?</h2>
+            <h2 class="text-4xl font-bold text-white mb-4">Get In Touch</h2>
+            <p class="text-gray-400 mb-8 text-sm">
+                Whether you have a question about my research interests, competitive programming strategies, or just want to connect, feel free to drop me a line!
+            </p>
+            <div class="flex justify-center space-x-6 text-2xl mb-8">
+                <a href="mailto:your.email@example.com" class="text-gray-400 hover:text-teal-400 transition"><i class="fa-solid fa-envelope"></i></a>
+                <a href="https://github.com/sadiamostofa9" target="_blank" class="text-gray-400 hover:text-teal-400 transition"><i class="fa-brands fa-github"></i></a>
+                <a href="https://linkedin.com/in/sadiamostofa" target="_blank" class="text-gray-400 hover:text-teal-400 transition"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+            <p class="text-xs font-mono text-gray-600">Designed & Built by Sadia Mostofa &copy; 2026</p>
+        </div>
+    </section>
+
+</body>
+</html>
